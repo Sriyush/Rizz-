@@ -1,5 +1,6 @@
 # Rizz++ -> A Lang simple like python and fun like Genz slangs
 
+
 *Tired of the same old boring programming languages?*
 
 Say hello to a fresh Gen-Z flavored language 🚀 — built entirely in C++ with a clean, Python-like syntax (but guess what… no annoying indentation rules).
